@@ -1,0 +1,5 @@
+# lock-ini-merge (aoife-m-nolan) local ignores
+Thumbs.db
+.pytest_cache/
+.DS_Store
+target/
