@@ -1,0 +1,1 @@
+Reads lockfile metadata from a YAML file, merges INI sections in deterministic sorted order, and reports duplicate key conflicts via stderr and non-zero exit.
